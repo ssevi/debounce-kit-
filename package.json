@@ -1,0 +1,20 @@
+{
+  "name": "@aryams/debounce-kit",
+  "version": "1.0.0",
+  "main": "./dist/debounce-kit.umd.js",
+  "module": "./dist/debounce-kit.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/debounce-kit.es.js",
+      "require": "./dist/debounce-kit.umd.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "license": "MIT",
+  "author": "Arya M S <ssevikamanas@gmail.com>",
+  "devDependencies": { "vite": "^5.0.0" }
+}
